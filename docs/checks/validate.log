@@ -1,4 +1,3 @@
-﻿$ python scripts/validate_dictionary.py
 数据源: data/capability_dictionary.json
 字典: 能力供给类型标签字典 v1.0.0
 
@@ -62,5 +61,3 @@ min=16 max=20 avg=18.2 上限=40
 
 == 失败项 0 条 ==
 结论: PASS（14 分组 / 72 类型 / 25 需求类型 / 99 配对，定义 16-20 字）
-
-EXIT=0
