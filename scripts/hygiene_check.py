@@ -32,9 +32,10 @@ def main() -> int:
     for path in sorted(ROOT.rglob("*")):
         if not path.is_file():
             continue
-        if any(part in SKIP_DIRS for part in path.parts):
+        rel = path.relative_to(ROOT)
+        if any(part in SKIP_DIRS for part in rel.parts):
             continue
-        if path.relative_to(ROOT).as_posix().startswith("docs/checks/"):
+        if rel.as_posix().startswith("docs/checks/"):
             continue
         if path.suffix.lower() in SKIP_SUFFIXES or path.resolve() == SELF:
             continue
@@ -43,12 +44,12 @@ def main() -> int:
         except UnicodeDecodeError:
             continue
         scanned += 1
-        rel = path.relative_to(ROOT).as_posix()
+        rel_posix = rel.as_posix()
         for label, pattern in PATTERNS:
             for lineno, line in enumerate(text.splitlines(), start=1):
                 if pattern.search(line):
                     hits += 1
-                    print("命中 %s | %s:%d | %s" % (label, rel, lineno, line.strip()[:120]))
+                    print("命中 %s | %s:%d | %s" % (label, rel_posix, lineno, line.strip()[:120]))
     print("扫描文本文件: %d 个" % scanned)
     print("命中: %d 条" % hits)
     print("结论: %s" % ("PASS（无命中）" if hits == 0 else "FAIL"))

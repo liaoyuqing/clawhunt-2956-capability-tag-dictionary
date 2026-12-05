@@ -303,6 +303,27 @@ def render_xlsx(doc: dict) -> bytes:
     return buffer.getvalue()
 
 
+def _xlsx_same_values(path: Path, payload: bytes) -> bool:
+    """逐单元格比较已存在的 XLSX 与新渲染结果，用于避免无意义重写。"""
+    try:
+        from openpyxl import load_workbook
+
+        new = load_workbook(io.BytesIO(payload))
+        old = load_workbook(path)
+    except Exception:
+        return False
+    if new.sheetnames != old.sheetnames:
+        return False
+    for name in new.sheetnames:
+        a, b = old[name], new[name]
+        if a.max_row != b.max_row or a.max_column != b.max_column:
+            return False
+        for row_a, row_b in zip(a.iter_rows(values_only=True), b.iter_rows(values_only=True)):
+            if row_a != row_b:
+                return False
+    return True
+
+
 def write_all(doc: dict, root: Path) -> list:
     written = []
     for rel, payload in render_text_artifacts(doc).items():
@@ -313,8 +334,11 @@ def write_all(doc: dict, root: Path) -> list:
     xlsx = render_xlsx(doc)
     target = root / "exports" / "capability-type-dictionary.xlsx"
     target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_bytes(xlsx)
-    written.append(("exports/capability-type-dictionary.xlsx", len(xlsx)))
+    if target.exists() and _xlsx_same_values(target, xlsx):
+        written.append(("exports/capability-type-dictionary.xlsx", target.stat().st_size))
+    else:
+        target.write_bytes(xlsx)
+        written.append(("exports/capability-type-dictionary.xlsx", len(xlsx)))
     return written
 
 

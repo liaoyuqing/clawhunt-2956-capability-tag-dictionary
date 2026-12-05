@@ -33,7 +33,7 @@ test_reject_two_sentence_definition (test_dictionary.TestNegativeControls.test_r
 test_reject_unreferenced_demand_type (test_dictionary.TestNegativeControls.test_reject_unreferenced_demand_type) ... ok
 System.Management.Automation.RemoteException
 ----------------------------------------------------------------------
-Ran 32 tests in 0.913s
+Ran 32 tests in 1.001s
 System.Management.Automation.RemoteException
 OK
 

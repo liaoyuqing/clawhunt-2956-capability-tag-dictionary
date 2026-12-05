@@ -13,7 +13,7 @@
 | AC3 定义为一句话 | `python scripts/validate_dictionary.py` | 全串仅 1 个终止标点且在结尾 | 72 / 72 通过 | `docs/checks/validate.log`；反向对照见 `docs/checks/unittest.log` |
 | AC3 定义不超过 40 字 | `python scripts/validate_dictionary.py` | 最长 <= 40 | 最长 20 字（最短 16、平均 18.2） | `docs/checks/measure.log` 第 6 行 |
 | 回归一致性 | `python -m unittest discover -s tests -v` | `Ran 32 tests`、`OK` | 32 项全部通过 | `docs/checks/unittest.log` |
-| 仓库卫生 | `python scripts/hygiene_check.py` | 命中 0 条 | 0 条（扫描 15 个文本文件，`docs/checks` 日志目录除外） | `docs/checks/hygiene.log` |
+| 仓库卫生 | `python scripts/hygiene_check.py` | 命中 0 条 | 0 条（扫描仓库内文本文件，`docs/checks` 日志目录除外） | `docs/checks/hygiene.log` |
 
 ## 反向对照（故意改坏数据，要求校验变红）
 
