@@ -1,0 +1,1016 @@
+{
+  "meta": {
+    "name": "能力供给类型标签字典",
+    "version": "1.0.0",
+    "locale": "zh-CN",
+    "stage": "Stage i 蓝图与命名 / 模块：数据字典与标签字典初稿",
+    "ticket": "S1-DD-019",
+    "purpose": "描述会员企业可以对外提供的能力，并给出与需求类型的配对关系。",
+    "updated": "2026-12-05"
+  },
+  "conventions": {
+    "capability_code": "SUP-{分组编码}-{组内两位序号}",
+    "demand_code": "DEM-{语义缩写}",
+    "definition": "一句话陈述，以句号结尾，字符数不超过 40。",
+    "pair_rule": "一个能力供给类型至少配对 1 个需求类型，编码必须存在于 demand_types。",
+    "example_rule": "虚构示例仅用于说明用法，不指向任何真实企业或个人。"
+  },
+  "rules": {
+    "min_groups": 10,
+    "min_capability_types": 50,
+    "min_types_per_group": 4,
+    "max_types_per_group": 8,
+    "max_definition_chars": 40,
+    "max_name_chars": 16,
+    "max_example_chars": 80,
+    "min_pairs_per_capability": 1,
+    "require_all_demand_types_covered": true
+  },
+  "groups": [
+    {
+      "order": 1,
+      "code": "TECH",
+      "name": "技术研发",
+      "description": "软件、硬件与系统集成类供给"
+    },
+    {
+      "order": 2,
+      "code": "PDES",
+      "name": "产品设计",
+      "description": "外观、结构、包装与界面设计类供给"
+    },
+    {
+      "order": 3,
+      "code": "MFG",
+      "name": "生产制造",
+      "description": "加工、成型、组装与试制类供给"
+    },
+    {
+      "order": 4,
+      "code": "CHAN",
+      "name": "渠道与销售",
+      "description": "经销、代理与直销类供给"
+    },
+    {
+      "order": 5,
+      "code": "MKT",
+      "name": "市场营销",
+      "description": "内容、投放、活动与增长类供给"
+    },
+    {
+      "order": 6,
+      "code": "CAPI",
+      "name": "资金与投资",
+      "description": "融资、补贴、并购与投资类供给"
+    },
+    {
+      "order": 7,
+      "code": "LEGL",
+      "name": "法律与财税",
+      "description": "合同、合规、知识产权与财税类供给"
+    },
+    {
+      "order": 8,
+      "code": "HRES",
+      "name": "人力资源",
+      "description": "招聘、薪酬、培训与人事外包类供给"
+    },
+    {
+      "order": 9,
+      "code": "DAIA",
+      "name": "数据与 AI",
+      "description": "数据治理、看板、模型与智能应用类供给"
+    },
+    {
+      "order": 10,
+      "code": "SPAC",
+      "name": "场地与设备",
+      "description": "场地租赁、展陈、装修与物业类供给"
+    },
+    {
+      "order": 11,
+      "code": "LOGI",
+      "name": "物流与供应链",
+      "description": "配送、仓储、干线运输与采购类供给"
+    },
+    {
+      "order": 12,
+      "code": "BRND",
+      "name": "品牌与文化传媒",
+      "description": "品牌策略、视觉、影视与公关类供给"
+    },
+    {
+      "order": 13,
+      "code": "EDU",
+      "name": "教育培训",
+      "description": "技能培训、课程开发与研学类供给"
+    },
+    {
+      "order": 14,
+      "code": "GLBL",
+      "name": "跨境与外贸",
+      "description": "海外准入、报关、跨境物流与结算类供给"
+    }
+  ],
+  "demand_types": [
+    {
+      "code": "DEM-SOFT",
+      "name": "软件定制开发",
+      "family": "软件与数据",
+      "definition": "需要定制开发业务系统或平台软件。"
+    },
+    {
+      "code": "DEM-APP",
+      "name": "移动应用开发",
+      "family": "软件与数据",
+      "definition": "需要手机应用或微信小程序等移动端产品。"
+    },
+    {
+      "code": "DEM-DATA",
+      "name": "数据分析与报表",
+      "family": "软件与数据",
+      "definition": "需要数据治理、指标口径或经营报表支持。"
+    },
+    {
+      "code": "DEM-AI",
+      "name": "智能应用落地",
+      "family": "软件与数据",
+      "definition": "需要模型、知识库或智能助手类应用。"
+    },
+    {
+      "code": "DEM-OPS",
+      "name": "系统运维与托管",
+      "family": "软件与数据",
+      "definition": "需要云资源部署、监控与日常运维支持。"
+    },
+    {
+      "code": "DEM-UX",
+      "name": "界面与体验设计",
+      "family": "设计与品牌",
+      "definition": "需要软件界面、交互流程或设计规范支持。"
+    },
+    {
+      "code": "DEM-PROD",
+      "name": "产品与工业设计",
+      "family": "设计与品牌",
+      "definition": "需要产品外观、结构或工程设计支持。"
+    },
+    {
+      "code": "DEM-BRAND",
+      "name": "品牌与视觉设计",
+      "family": "设计与品牌",
+      "definition": "需要品牌定位、视觉识别或传播物料设计。"
+    },
+    {
+      "code": "DEM-SAMPLE",
+      "name": "打样与试制",
+      "family": "生产与供应",
+      "definition": "需要样品制作、模具开发或小批试制。"
+    },
+    {
+      "code": "DEM-BATCH",
+      "name": "批量生产代工",
+      "family": "生产与供应",
+      "definition": "需要批量生产、组装或产线代工。"
+    },
+    {
+      "code": "DEM-SUPPLY",
+      "name": "采购寻源",
+      "family": "生产与供应",
+      "definition": "需要供应商寻源、比价与准入评估。"
+    },
+    {
+      "code": "DEM-LOGI",
+      "name": "仓配与运输",
+      "family": "生产与供应",
+      "definition": "需要仓储、同城配送或干线运输履约。"
+    },
+    {
+      "code": "DEM-INSTALL",
+      "name": "现场安装与施工",
+      "family": "空间与工程",
+      "definition": "需要现场安装、装修施工或设备调试。"
+    },
+    {
+      "code": "DEM-SPACE",
+      "name": "场地租赁与会务",
+      "family": "空间与工程",
+      "definition": "需要会议场地、活动场地或设备租赁。"
+    },
+    {
+      "code": "DEM-EVENT",
+      "name": "活动策划与执行",
+      "family": "市场与销售",
+      "definition": "需要活动、展会或参访的策划与落地执行。"
+    },
+    {
+      "code": "DEM-PROMO",
+      "name": "市场推广与获客",
+      "family": "市场与销售",
+      "definition": "需要内容、投放或私域运营获取客户线索。"
+    },
+    {
+      "code": "DEM-CHANNEL",
+      "name": "渠道拓展与分销",
+      "family": "市场与销售",
+      "definition": "需要区域经销、行业代理或渠道政策支持。"
+    },
+    {
+      "code": "DEM-RSRCH",
+      "name": "市场调研与洞察",
+      "family": "市场与销售",
+      "definition": "需要市场、竞品或客户需求的调研结论。"
+    },
+    {
+      "code": "DEM-FUND",
+      "name": "融资与资本对接",
+      "family": "资本与合规",
+      "definition": "需要股权融资、补贴申报或并购交易支持。"
+    },
+    {
+      "code": "DEM-LEGAL",
+      "name": "合同与合规审查",
+      "family": "资本与合规",
+      "definition": "需要合同审查、合规体系或法律意见支持。"
+    },
+    {
+      "code": "DEM-TAX",
+      "name": "财税核算与筹划",
+      "family": "资本与合规",
+      "definition": "需要记账报税、汇算或税务筹划支持。"
+    },
+    {
+      "code": "DEM-IP",
+      "name": "知识产权与资质",
+      "family": "资本与合规",
+      "definition": "需要商标专利代理或工商资质办理。"
+    },
+    {
+      "code": "DEM-HIRE",
+      "name": "招聘与人才配置",
+      "family": "组织与人才",
+      "definition": "需要人才寻访、批量招聘或用工派遣。"
+    },
+    {
+      "code": "DEM-TRAIN",
+      "name": "培训与咨询",
+      "family": "组织与人才",
+      "definition": "需要课程培训、内训开发或管理咨询。"
+    },
+    {
+      "code": "DEM-CROSS",
+      "name": "跨境出海与报关",
+      "family": "跨境业务",
+      "definition": "需要海外市场准入、报关或跨境结算支持。"
+    }
+  ],
+  "capability_types": [
+    {
+      "code": "SUP-TECH-01",
+      "group": "TECH",
+      "name": "定制软件研发",
+      "definition": "按业务需求设计并开发定制软件系统。",
+      "demand_codes": [
+        "DEM-SOFT"
+      ],
+      "example": "虚构示例：某仓储团队用 8 周上线一套入库预约系统。"
+    },
+    {
+      "code": "SUP-TECH-02",
+      "group": "TECH",
+      "name": "移动应用开发",
+      "definition": "开发手机应用与微信小程序等移动端产品。",
+      "demand_codes": [
+        "DEM-APP"
+      ],
+      "example": "虚构示例：某连锁门店开发会员小程序，支持预约到店。"
+    },
+    {
+      "code": "SUP-TECH-03",
+      "group": "TECH",
+      "name": "系统集成与接口对接",
+      "definition": "打通多套系统的数据与接口形成统一调用链。",
+      "demand_codes": [
+        "DEM-SOFT",
+        "DEM-DATA"
+      ],
+      "example": "虚构示例：某贸易团队把订单系统与财务系统对接。"
+    },
+    {
+      "code": "SUP-TECH-04",
+      "group": "TECH",
+      "name": "云资源部署与运维托管",
+      "definition": "提供云主机部署、监控告警与日常运维托管。",
+      "demand_codes": [
+        "DEM-OPS"
+      ],
+      "example": "虚构示例：某设计工作室托管 3 台云主机并做月度巡检。"
+    },
+    {
+      "code": "SUP-TECH-05",
+      "group": "TECH",
+      "name": "嵌入式与硬件研发",
+      "definition": "研发嵌入式控制板卡与配套固件程序。",
+      "demand_codes": [
+        "DEM-SAMPLE",
+        "DEM-SOFT"
+      ],
+      "example": "虚构示例：某设备厂开发一款门禁控制板并完成打样。"
+    },
+    {
+      "code": "SUP-TECH-06",
+      "group": "TECH",
+      "name": "技术架构咨询",
+      "definition": "为技术选型与系统架构提供评审与改进建议。",
+      "demand_codes": [
+        "DEM-TRAIN",
+        "DEM-SOFT"
+      ],
+      "example": "虚构示例：某创业团队请顾问评审数据中台选型方案。"
+    },
+    {
+      "code": "SUP-PDES-01",
+      "group": "PDES",
+      "name": "工业产品外观设计",
+      "definition": "提供产品造型、色彩与材质的外观设计方案。",
+      "demand_codes": [
+        "DEM-PROD"
+      ],
+      "example": "虚构示例：某灯具厂委托设计一款办公桌灯外观。"
+    },
+    {
+      "code": "SUP-PDES-02",
+      "group": "PDES",
+      "name": "结构设计与工程出图",
+      "definition": "完成产品结构设计并输出可加工的工程图纸。",
+      "demand_codes": [
+        "DEM-PROD",
+        "DEM-SAMPLE"
+      ],
+      "example": "虚构示例：某装备团队拿到 42 张零件工程图用于开模。"
+    },
+    {
+      "code": "SUP-PDES-03",
+      "group": "PDES",
+      "name": "包装与印刷设计",
+      "definition": "设计产品包装结构与印刷版面并跟色交付。",
+      "demand_codes": [
+        "DEM-BRAND",
+        "DEM-PROD"
+      ],
+      "example": "虚构示例：某茶饮品牌设计礼盒包装并现场跟色。"
+    },
+    {
+      "code": "SUP-PDES-04",
+      "group": "PDES",
+      "name": "交互与界面设计",
+      "definition": "设计软件产品的操作流程、界面与交互细节。",
+      "demand_codes": [
+        "DEM-UX"
+      ],
+      "example": "虚构示例：某工作台完成 18 个页面的交互稿与标注。"
+    },
+    {
+      "code": "SUP-PDES-05",
+      "group": "PDES",
+      "name": "设计规范与组件库",
+      "definition": "沉淀设计规范并搭建可复用的界面组件库。",
+      "demand_codes": [
+        "DEM-UX",
+        "DEM-SOFT"
+      ],
+      "example": "虚构示例：某平台整理色彩与间距规范并交付组件库。"
+    },
+    {
+      "code": "SUP-MFG-01",
+      "group": "MFG",
+      "name": "精密机加工",
+      "definition": "提供车铣磨等精密零件的加工与检测服务。",
+      "demand_codes": [
+        "DEM-SAMPLE",
+        "DEM-BATCH"
+      ],
+      "example": "虚构示例：某工作室承接 200 件铝合金轴套的加工。"
+    },
+    {
+      "code": "SUP-MFG-02",
+      "group": "MFG",
+      "name": "模具与注塑成型",
+      "definition": "制作注塑模具并完成塑胶件的批量成型。",
+      "demand_codes": [
+        "DEM-SAMPLE",
+        "DEM-BATCH"
+      ],
+      "example": "虚构示例：某工厂开一套两腔模具并试模 300 件。"
+    },
+    {
+      "code": "SUP-MFG-03",
+      "group": "MFG",
+      "name": "钣金与结构件加工",
+      "definition": "完成钣金下料、折弯、焊接与表面处理。",
+      "demand_codes": [
+        "DEM-SAMPLE",
+        "DEM-BATCH"
+      ],
+      "example": "虚构示例：某车间承接 60 套机箱钣金件加工。"
+    },
+    {
+      "code": "SUP-MFG-04",
+      "group": "MFG",
+      "name": "电子组装与测试",
+      "definition": "承接电路板贴装、整机组装与功能测试。",
+      "demand_codes": [
+        "DEM-BATCH"
+      ],
+      "example": "虚构示例：某电子厂完成 500 块控制板贴装与老化测试。"
+    },
+    {
+      "code": "SUP-MFG-05",
+      "group": "MFG",
+      "name": "小批量试制",
+      "definition": "为新产品提供小批量打样与工艺验证。",
+      "demand_codes": [
+        "DEM-SAMPLE"
+      ],
+      "example": "虚构示例：某新品先试制 30 台并输出工艺问题清单。"
+    },
+    {
+      "code": "SUP-MFG-06",
+      "group": "MFG",
+      "name": "产线代工与产能共享",
+      "definition": "开放闲置产线承接代工并按工时分摊成本。",
+      "demand_codes": [
+        "DEM-BATCH"
+      ],
+      "example": "虚构示例：某工厂在淡季承接外部装配订单 3 个月。"
+    },
+    {
+      "code": "SUP-CHAN-01",
+      "group": "CHAN",
+      "name": "区域经销网络",
+      "definition": "在指定区域铺设经销网点并承担压货销售。",
+      "demand_codes": [
+        "DEM-CHANNEL"
+      ],
+      "example": "虚构示例：某品牌在 2 个省份发展 12 家区域经销商。"
+    },
+    {
+      "code": "SUP-CHAN-02",
+      "group": "CHAN",
+      "name": "行业渠道代理",
+      "definition": "以行业代理身份拓展客户并完成签约回款。",
+      "demand_codes": [
+        "DEM-CHANNEL"
+      ],
+      "example": "虚构示例：某代理团队在教育行业签下 20 家客户。"
+    },
+    {
+      "code": "SUP-CHAN-03",
+      "group": "CHAN",
+      "name": "电商店铺代运营",
+      "definition": "代运营电商店铺的选品、上架与日常销售。",
+      "demand_codes": [
+        "DEM-PROMO",
+        "DEM-CHANNEL"
+      ],
+      "example": "虚构示例：某代运营团队接手一家家居店铺的日常运营。"
+    },
+    {
+      "code": "SUP-CHAN-04",
+      "group": "CHAN",
+      "name": "大客户直销",
+      "definition": "由专职团队直接跟进大客户的商机与签约。",
+      "demand_codes": [
+        "DEM-CHANNEL"
+      ],
+      "example": "虚构示例：某团队用 3 个月跟进 5 家集团客户并签约。"
+    },
+    {
+      "code": "SUP-CHAN-05",
+      "group": "CHAN",
+      "name": "渠道政策设计",
+      "definition": "设计经销层级、返利规则与渠道管理制度。",
+      "demand_codes": [
+        "DEM-CHANNEL",
+        "DEM-TRAIN"
+      ],
+      "example": "虚构示例：某厂商重设三级经销返利表并培训渠道经理。"
+    },
+    {
+      "code": "SUP-MKT-01",
+      "group": "MKT",
+      "name": "内容营销运营",
+      "definition": "策划并持续产出图文与视频内容获取线索。",
+      "demand_codes": [
+        "DEM-PROMO"
+      ],
+      "example": "虚构示例：某团队按月产出 12 篇案例文章带来咨询线索。"
+    },
+    {
+      "code": "SUP-MKT-02",
+      "group": "MKT",
+      "name": "搜索与信息流投放",
+      "definition": "投放搜索与信息流广告并优化获客成本。",
+      "demand_codes": [
+        "DEM-PROMO"
+      ],
+      "example": "虚构示例：某教育机构把单条线索成本从 90 元降到 60 元。"
+    },
+    {
+      "code": "SUP-MKT-03",
+      "group": "MKT",
+      "name": "活动与展会执行",
+      "definition": "承接线下活动、展会的策划、搭建与执行。",
+      "demand_codes": [
+        "DEM-EVENT"
+      ],
+      "example": "虚构示例：某展会 3 天接待 400 位访客并回收名片。"
+    },
+    {
+      "code": "SUP-MKT-04",
+      "group": "MKT",
+      "name": "市场调研与竞品分析",
+      "definition": "通过访谈与公开资料输出市场与竞品结论。",
+      "demand_codes": [
+        "DEM-RSRCH"
+      ],
+      "example": "虚构示例：某团队访谈 20 位客户并输出竞品价格带报告。"
+    },
+    {
+      "code": "SUP-MKT-05",
+      "group": "MKT",
+      "name": "私域与会员增长",
+      "definition": "搭建私域流量池并设计会员拉新与留存。",
+      "demand_codes": [
+        "DEM-PROMO"
+      ],
+      "example": "虚构示例：某门店用社群把复购率从 18% 提到 27%。"
+    },
+    {
+      "code": "SUP-CAPI-01",
+      "group": "CAPI",
+      "name": "股权融资顾问",
+      "definition": "梳理融资故事并对接机构完成股权融资。",
+      "demand_codes": [
+        "DEM-FUND"
+      ],
+      "example": "虚构示例：某团队协助一家企业完成首轮 2000 万元融资。"
+    },
+    {
+      "code": "SUP-CAPI-02",
+      "group": "CAPI",
+      "name": "政策补贴申报",
+      "definition": "匹配产业政策并代理补贴项目的材料申报。",
+      "demand_codes": [
+        "DEM-FUND"
+      ],
+      "example": "虚构示例：某机构为一款软件产品申报专项资金 120 万元。"
+    },
+    {
+      "code": "SUP-CAPI-03",
+      "group": "CAPI",
+      "name": "并购与重组顾问",
+      "definition": "提供标的筛选、估值与交易结构设计。",
+      "demand_codes": [
+        "DEM-FUND"
+      ],
+      "example": "虚构示例：某顾问团队撮合两家同行企业完成股权收购。"
+    },
+    {
+      "code": "SUP-CAPI-04",
+      "group": "CAPI",
+      "name": "产业基金投资",
+      "definition": "以基金方式对成长期企业进行股权投资。",
+      "demand_codes": [
+        "DEM-FUND"
+      ],
+      "example": "虚构示例：某基金向一家制造企业投资 3000 万元占股 15%。"
+    },
+    {
+      "code": "SUP-LEGL-01",
+      "group": "LEGL",
+      "name": "合同起草与审查",
+      "definition": "起草、审查商事合同并提示履约风险点。",
+      "demand_codes": [
+        "DEM-LEGAL"
+      ],
+      "example": "虚构示例：某律所审查 30 份采购合同并出具风险清单。"
+    },
+    {
+      "code": "SUP-LEGL-02",
+      "group": "LEGL",
+      "name": "合规体系搭建",
+      "definition": "梳理业务流程并搭建可执行的合规制度。",
+      "demand_codes": [
+        "DEM-LEGAL"
+      ],
+      "example": "虚构示例：某咨询团队为一家平台搭建数据合规制度。"
+    },
+    {
+      "code": "SUP-LEGL-03",
+      "group": "LEGL",
+      "name": "知识产权申请",
+      "definition": "代理商标、专利与著作权的申请与维护。",
+      "demand_codes": [
+        "DEM-IP"
+      ],
+      "example": "虚构示例：某代理机构为一家企业提交 12 件商标申请。"
+    },
+    {
+      "code": "SUP-LEGL-04",
+      "group": "LEGL",
+      "name": "代理记账与报税",
+      "definition": "承接日常记账、纳税申报与年度汇算。",
+      "demand_codes": [
+        "DEM-TAX"
+      ],
+      "example": "虚构示例：某代账机构为 40 家小微企业按月记账报税。"
+    },
+    {
+      "code": "SUP-LEGL-05",
+      "group": "LEGL",
+      "name": "税务筹划",
+      "definition": "在合规前提下设计税负优化与稽查应对方案。",
+      "demand_codes": [
+        "DEM-TAX"
+      ],
+      "example": "虚构示例：某事务所为一家贸易公司重排业务结构降税负。"
+    },
+    {
+      "code": "SUP-LEGL-06",
+      "group": "LEGL",
+      "name": "工商注册与资质代办",
+      "definition": "代办公司注册、变更与行业资质许可。",
+      "demand_codes": [
+        "DEM-IP",
+        "DEM-LEGAL"
+      ],
+      "example": "虚构示例：某代办机构用 10 个工作日办结一项行业许可。"
+    },
+    {
+      "code": "SUP-HRES-01",
+      "group": "HRES",
+      "name": "中高端人才寻访",
+      "definition": "定向寻访管理与技术岗位人选并完成入职。",
+      "demand_codes": [
+        "DEM-HIRE"
+      ],
+      "example": "虚构示例：某猎头团队 45 天为一家企业招到技术负责人。"
+    },
+    {
+      "code": "SUP-HRES-02",
+      "group": "HRES",
+      "name": "批量招聘与派遣",
+      "definition": "承接批量岗位招聘、面试组织与用工派遣。",
+      "demand_codes": [
+        "DEM-HIRE"
+      ],
+      "example": "虚构示例：某人力公司一次为工厂招聘 80 名产线员工。"
+    },
+    {
+      "code": "SUP-HRES-03",
+      "group": "HRES",
+      "name": "薪酬绩效设计",
+      "definition": "设计薪酬结构与绩效考核方案并落地辅导。",
+      "demand_codes": [
+        "DEM-HIRE",
+        "DEM-TRAIN"
+      ],
+      "example": "虚构示例：某顾问为一家 120 人企业重做职级与薪酬表。"
+    },
+    {
+      "code": "SUP-HRES-04",
+      "group": "HRES",
+      "name": "企业内训交付",
+      "definition": "按岗位能力模型开发并交付内训课程。",
+      "demand_codes": [
+        "DEM-TRAIN"
+      ],
+      "example": "虚构示例：某讲师团队交付 6 期销售新人训练营。"
+    },
+    {
+      "code": "SUP-HRES-05",
+      "group": "HRES",
+      "name": "人力资源外包",
+      "definition": "承接社保公积金、考勤与员工关系事务。",
+      "demand_codes": [
+        "DEM-HIRE",
+        "DEM-OPS"
+      ],
+      "example": "虚构示例：某外包商为一家企业托管 200 人的社保事务。"
+    },
+    {
+      "code": "SUP-DAIA-01",
+      "group": "DAIA",
+      "name": "数据治理与主数据",
+      "definition": "梳理数据标准并建设主数据与质量规则。",
+      "demand_codes": [
+        "DEM-DATA"
+      ],
+      "example": "虚构示例：某团队统一 6 类主数据并建立质量校验规则。"
+    },
+    {
+      "code": "SUP-DAIA-02",
+      "group": "DAIA",
+      "name": "经营看板开发",
+      "definition": "搭建指标口径统一的报表与经营驾驶舱。",
+      "demand_codes": [
+        "DEM-DATA"
+      ],
+      "example": "虚构示例：某公司上线 24 张经营看板并统一指标口径。"
+    },
+    {
+      "code": "SUP-DAIA-03",
+      "group": "DAIA",
+      "name": "算法模型训练",
+      "definition": "基于业务数据训练并调优预测类模型。",
+      "demand_codes": [
+        "DEM-AI",
+        "DEM-DATA"
+      ],
+      "example": "虚构示例：某团队训练销量预测模型，误差下降 11 个点。"
+    },
+    {
+      "code": "SUP-DAIA-04",
+      "group": "DAIA",
+      "name": "大模型应用搭建",
+      "definition": "用大模型与知识库搭建问答与文档助手。",
+      "demand_codes": [
+        "DEM-AI"
+      ],
+      "example": "虚构示例：某企业上线制度问答助手，覆盖 300 份文档。"
+    },
+    {
+      "code": "SUP-DAIA-05",
+      "group": "DAIA",
+      "name": "数据标注与语料加工",
+      "definition": "组织人工标注与语料清洗形成训练数据集。",
+      "demand_codes": [
+        "DEM-AI",
+        "DEM-DATA"
+      ],
+      "example": "虚构示例：某标注团队完成 5 万条客服语料清洗标注。"
+    },
+    {
+      "code": "SUP-DAIA-06",
+      "group": "DAIA",
+      "name": "数据安全评估",
+      "definition": "开展数据分类分级与出境合规风险评估。",
+      "demand_codes": [
+        "DEM-LEGAL",
+        "DEM-DATA"
+      ],
+      "example": "虚构示例：某评估团队为一家平台出具数据分级清单。"
+    },
+    {
+      "code": "SUP-SPAC-01",
+      "group": "SPAC",
+      "name": "会议场地租赁",
+      "definition": "提供培训室、路演厅等场地的按日租赁。",
+      "demand_codes": [
+        "DEM-SPACE"
+      ],
+      "example": "虚构示例：某空间按日出租 2 间路演厅并配会务服务。"
+    },
+    {
+      "code": "SUP-SPAC-02",
+      "group": "SPAC",
+      "name": "会展搭建与舞美",
+      "definition": "承接展台搭建、灯光音响与现场舞美。",
+      "demand_codes": [
+        "DEM-EVENT",
+        "DEM-SPACE"
+      ],
+      "example": "虚构示例：某搭建商 3 天完成 36 平方米展台搭建。"
+    },
+    {
+      "code": "SUP-SPAC-03",
+      "group": "SPAC",
+      "name": "办公空间装修",
+      "definition": "提供办公空间的硬装施工与软装配置。",
+      "demand_codes": [
+        "DEM-INSTALL"
+      ],
+      "example": "虚构示例：某施工队 45 天交付 600 平方米办公室装修。"
+    },
+    {
+      "code": "SUP-SPAC-04",
+      "group": "SPAC",
+      "name": "设备租赁与维保",
+      "definition": "出租办公与活动设备并提供上门维保。",
+      "demand_codes": [
+        "DEM-SPACE",
+        "DEM-OPS"
+      ],
+      "example": "虚构示例：某公司按月出租 20 台投影与音响设备。"
+    },
+    {
+      "code": "SUP-SPAC-05",
+      "group": "SPAC",
+      "name": "园区物业与安保",
+      "definition": "承担园区保洁、安保与设施巡检值守。",
+      "demand_codes": [
+        "DEM-OPS",
+        "DEM-SPACE"
+      ],
+      "example": "虚构示例：某物业团队为 3 栋楼提供 12 小时安保值守。"
+    },
+    {
+      "code": "SUP-LOGI-01",
+      "group": "LOGI",
+      "name": "城市配送",
+      "definition": "承接同城门店与客户的当日配送履约。",
+      "demand_codes": [
+        "DEM-LOGI"
+      ],
+      "example": "虚构示例：某配送队每天为 30 家门店完成当日送达。"
+    },
+    {
+      "code": "SUP-LOGI-02",
+      "group": "LOGI",
+      "name": "仓储与库存管理",
+      "definition": "提供仓库存放、盘点与库存周转管理。",
+      "demand_codes": [
+        "DEM-LOGI"
+      ],
+      "example": "虚构示例：某仓库为客户管理 2000 个 SKU 的库存周转。"
+    },
+    {
+      "code": "SUP-LOGI-03",
+      "group": "LOGI",
+      "name": "干线运输",
+      "definition": "组织跨城干线运输与多式联运衔接。",
+      "demand_codes": [
+        "DEM-LOGI"
+      ],
+      "example": "虚构示例：某物流商每周发 6 车干线货物到 3 个城市。"
+    },
+    {
+      "code": "SUP-LOGI-04",
+      "group": "LOGI",
+      "name": "采购寻源",
+      "definition": "按品类寻源比价并完成供应商准入评估。",
+      "demand_codes": [
+        "DEM-SUPPLY"
+      ],
+      "example": "虚构示例：某团队为包装品类找到 5 家备选供应商。"
+    },
+    {
+      "code": "SUP-BRND-01",
+      "group": "BRND",
+      "name": "品牌定位与命名",
+      "definition": "梳理品牌定位并输出命名与话语体系。",
+      "demand_codes": [
+        "DEM-BRAND"
+      ],
+      "example": "虚构示例：某咨询团队为一个新品牌完成定位与命名。"
+    },
+    {
+      "code": "SUP-BRND-02",
+      "group": "BRND",
+      "name": "视觉识别设计",
+      "definition": "设计标志、字体与色彩等品牌视觉资产。",
+      "demand_codes": [
+        "DEM-BRAND"
+      ],
+      "example": "虚构示例：某设计公司交付一套含 12 项规范的视觉手册。"
+    },
+    {
+      "code": "SUP-BRND-03",
+      "group": "BRND",
+      "name": "宣传片与短视频",
+      "definition": "策划拍摄企业宣传片与产品短视频。",
+      "demand_codes": [
+        "DEM-BRAND",
+        "DEM-PROMO"
+      ],
+      "example": "虚构示例：某摄制组 5 天拍完一支 3 分钟企业宣传片。"
+    },
+    {
+      "code": "SUP-BRND-04",
+      "group": "BRND",
+      "name": "公关传播",
+      "definition": "策划媒体选题并组织稿件发布与舆情应对。",
+      "demand_codes": [
+        "DEM-PROMO"
+      ],
+      "example": "虚构示例：某公关团队策划 8 篇报道并在 5 家媒体发布。"
+    },
+    {
+      "code": "SUP-BRND-05",
+      "group": "BRND",
+      "name": "展厅视觉营造",
+      "definition": "设计企业展厅的动线、图文与多媒体内容。",
+      "demand_codes": [
+        "DEM-BRAND",
+        "DEM-EVENT"
+      ],
+      "example": "虚构示例：某团队为 200 平方米展厅设计参观动线与图文。"
+    },
+    {
+      "code": "SUP-EDU-01",
+      "group": "EDU",
+      "name": "职业技能培训",
+      "definition": "面向在职人员开设岗位技能与实操课程。",
+      "demand_codes": [
+        "DEM-TRAIN"
+      ],
+      "example": "虚构示例：某机构开设 4 周数据分析实操班，结业 30 人。"
+    },
+    {
+      "code": "SUP-EDU-02",
+      "group": "EDU",
+      "name": "定制课程开发",
+      "definition": "按企业岗位需求开发课程与考核题库。",
+      "demand_codes": [
+        "DEM-TRAIN"
+      ],
+      "example": "虚构示例：某团队为客服岗位开发 8 门课与 200 道题。"
+    },
+    {
+      "code": "SUP-EDU-03",
+      "group": "EDU",
+      "name": "认证考试辅导",
+      "definition": "提供职业资格认证的考前辅导与模考。",
+      "demand_codes": [
+        "DEM-TRAIN"
+      ],
+      "example": "虚构示例：某机构组织 3 轮模考，通过率提升 15 个点。"
+    },
+    {
+      "code": "SUP-EDU-04",
+      "group": "EDU",
+      "name": "研学与参访组织",
+      "definition": "组织企业研学、标杆参访与交流行程。",
+      "demand_codes": [
+        "DEM-EVENT",
+        "DEM-TRAIN"
+      ],
+      "example": "虚构示例：某机构组织 40 人赴外地参访 3 家企业。"
+    },
+    {
+      "code": "SUP-EDU-05",
+      "group": "EDU",
+      "name": "在线学习平台",
+      "definition": "搭建课程点播、考试与学习数据平台。",
+      "demand_codes": [
+        "DEM-SOFT",
+        "DEM-TRAIN"
+      ],
+      "example": "虚构示例：某团队上线含 120 门课的学习平台。"
+    },
+    {
+      "code": "SUP-GLBL-01",
+      "group": "GLBL",
+      "name": "海外市场准入",
+      "definition": "调研目标市场准入规则并给出落地路径。",
+      "demand_codes": [
+        "DEM-CROSS"
+      ],
+      "example": "虚构示例：某团队完成东南亚两国准入规则与成本测算。"
+    },
+    {
+      "code": "SUP-GLBL-02",
+      "group": "GLBL",
+      "name": "报关与单证",
+      "definition": "承接进出口报关、原产地证与单证制作。",
+      "demand_codes": [
+        "DEM-CROSS"
+      ],
+      "example": "虚构示例：某报关行每月为一家企业申报 30 票出口单。"
+    },
+    {
+      "code": "SUP-GLBL-03",
+      "group": "GLBL",
+      "name": "跨境物流与海外仓",
+      "definition": "组织跨境运输并管理海外仓备货与发货。",
+      "demand_codes": [
+        "DEM-CROSS",
+        "DEM-LOGI"
+      ],
+      "example": "虚构示例：某物流商为一家企业备货 500 件到海外仓。"
+    },
+    {
+      "code": "SUP-GLBL-04",
+      "group": "GLBL",
+      "name": "海外渠道运营",
+      "definition": "招募海外经销伙伴并做本地化运营支持。",
+      "demand_codes": [
+        "DEM-CROSS",
+        "DEM-CHANNEL"
+      ],
+      "example": "虚构示例：某团队在海外招募 4 家经销伙伴并培训。"
+    },
+    {
+      "code": "SUP-GLBL-05",
+      "group": "GLBL",
+      "name": "跨境结算与汇率避险",
+      "definition": "设计跨境收付路径并对冲汇率波动风险。",
+      "demand_codes": [
+        "DEM-CROSS",
+        "DEM-FUND"
+      ],
+      "example": "虚构示例：某服务商为一家出口企业设计远期结汇方案。"
+    }
+  ]
+}

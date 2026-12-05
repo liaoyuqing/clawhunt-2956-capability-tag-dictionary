@@ -1,0 +1,40 @@
+﻿$ python -m unittest discover -s tests -v
+test_ac1_capability_count_at_least_fifty (test_dictionary.TestAcceptanceCriteria.test_ac1_capability_count_at_least_fifty) ... ok
+test_ac1_each_group_has_four_to_eight_types (test_dictionary.TestAcceptanceCriteria.test_ac1_each_group_has_four_to_eight_types) ... ok
+test_ac1_group_count_at_least_ten (test_dictionary.TestAcceptanceCriteria.test_ac1_group_count_at_least_ten) ... ok
+test_ac2_every_capability_has_a_demand_type (test_dictionary.TestAcceptanceCriteria.test_ac2_every_capability_has_a_demand_type) ... ok
+test_ac2_every_demand_type_is_referenced (test_dictionary.TestAcceptanceCriteria.test_ac2_every_demand_type_is_referenced) ... ok
+test_ac2_no_dangling_demand_code (test_dictionary.TestAcceptanceCriteria.test_ac2_no_dangling_demand_code) ... ok
+test_ac3_definitions_are_single_sentence_within_forty_chars (test_dictionary.TestAcceptanceCriteria.test_ac3_definitions_are_single_sentence_within_forty_chars) ... ok
+test_report_has_no_errors (test_dictionary.TestAcceptanceCriteria.test_report_has_no_errors) ... ok
+test_committed_xlsx_is_readable (test_dictionary.TestGeneratedArtifacts.test_committed_xlsx_is_readable) ... ok
+test_csv_row_counts (test_dictionary.TestGeneratedArtifacts.test_csv_row_counts) ... ok
+test_seed_sql_contains_every_code (test_dictionary.TestGeneratedArtifacts.test_seed_sql_contains_every_code) ... ok
+test_text_artifacts_are_up_to_date (test_dictionary.TestGeneratedArtifacts.test_text_artifacts_are_up_to_date) ... ok
+test_xlsx_sheets_and_row_counts (test_dictionary.TestGeneratedArtifacts.test_xlsx_sheets_and_row_counts) ... ok
+test_codes_are_unique (test_dictionary.TestIntegrity.test_codes_are_unique) ... ok
+test_codes_follow_convention_and_match_group (test_dictionary.TestIntegrity.test_codes_follow_convention_and_match_group) ... ok
+test_examples_are_fictional_and_present (test_dictionary.TestIntegrity.test_examples_are_fictional_and_present) ... ok
+test_metrics_match_source_arrays (test_dictionary.TestIntegrity.test_metrics_match_source_arrays) ... ok
+test_names_and_definitions_are_unique (test_dictionary.TestIntegrity.test_names_and_definitions_are_unique) ... ok
+test_pair_index_has_no_missing_side (test_dictionary.TestIntegrity.test_pair_index_has_no_missing_side) ... ok
+test_negative_controls_do_not_leak_into_source (test_dictionary.TestNegativeControls.test_negative_controls_do_not_leak_into_source) ... ok
+test_reject_capability_without_demand_type (test_dictionary.TestNegativeControls.test_reject_capability_without_demand_type) ... ok
+test_reject_code_group_mismatch (test_dictionary.TestNegativeControls.test_reject_code_group_mismatch) ... ok
+test_reject_dangling_demand_code (test_dictionary.TestNegativeControls.test_reject_dangling_demand_code) ... ok
+test_reject_definition_over_forty_chars (test_dictionary.TestNegativeControls.test_reject_definition_over_forty_chars) ... ok
+test_reject_duplicate_demand_reference (test_dictionary.TestNegativeControls.test_reject_duplicate_demand_reference) ... ok
+test_reject_duplicate_name (test_dictionary.TestNegativeControls.test_reject_duplicate_name) ... ok
+test_reject_fewer_than_fifty_types (test_dictionary.TestNegativeControls.test_reject_fewer_than_fifty_types) ... ok
+test_reject_fewer_than_ten_groups (test_dictionary.TestNegativeControls.test_reject_fewer_than_ten_groups) ... ok
+test_reject_group_with_three_types (test_dictionary.TestNegativeControls.test_reject_group_with_three_types) ... ok
+test_reject_missing_full_stop (test_dictionary.TestNegativeControls.test_reject_missing_full_stop) ... ok
+test_reject_two_sentence_definition (test_dictionary.TestNegativeControls.test_reject_two_sentence_definition) ... ok
+test_reject_unreferenced_demand_type (test_dictionary.TestNegativeControls.test_reject_unreferenced_demand_type) ... ok
+System.Management.Automation.RemoteException
+----------------------------------------------------------------------
+Ran 32 tests in 0.913s
+System.Management.Automation.RemoteException
+OK
+
+EXIT=0

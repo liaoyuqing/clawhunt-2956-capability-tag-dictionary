@@ -1,0 +1,59 @@
+"""仓库卫生扫描：密钥、内网地址、本机路径、占位词与超长十六进制串。
+
+扫描对象是仓库内所有文本文件（跳过二进制与版本库目录）；脚本自身被排除，
+否则它要匹配的字面量会把自己判为命中。
+"""
+from __future__ import annotations
+
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SKIP_DIRS = {".git", "clean", "__pycache__"}
+SKIP_SUFFIXES = {".xlsx", ".png", ".jpg", ".jpeg", ".gif", ".pyc", ".zip"}
+SELF = Path(__file__).resolve()
+
+PATTERNS = [
+    ("平台密钥 cph_", re.compile(r"cph_\w")),
+    ("GitHub 令牌", re.compile(r"gh[pou]_[A-Za-z0-9]{8,}")),
+    ("Bearer 头", re.compile(r"Bearer\s+[A-Za-z0-9._-]{8,}")),
+    ("内网回环地址", re.compile(r"local" + r"host|127\.0\.0\.1")),
+    ("全零监听地址", re.compile(r"0\.0\.0\.0")),
+    ("本机绝对路径", re.compile(r"[A-Za-z]:[\\/]AI")),
+    ("占位词", re.compile(r"TO" + r"DO|place" + r"holder|x{3,}|占位")),
+    ("40 位十六进制串", re.compile(r"\b[0-9a-f]{40}\b")),
+]
+
+
+def main() -> int:
+    hits = 0
+    scanned = 0
+    for path in sorted(ROOT.rglob("*")):
+        if not path.is_file():
+            continue
+        if any(part in SKIP_DIRS for part in path.parts):
+            continue
+        if path.relative_to(ROOT).as_posix().startswith("docs/checks/"):
+            continue
+        if path.suffix.lower() in SKIP_SUFFIXES or path.resolve() == SELF:
+            continue
+        try:
+            text = path.read_text(encoding="utf-8")
+        except UnicodeDecodeError:
+            continue
+        scanned += 1
+        rel = path.relative_to(ROOT).as_posix()
+        for label, pattern in PATTERNS:
+            for lineno, line in enumerate(text.splitlines(), start=1):
+                if pattern.search(line):
+                    hits += 1
+                    print("命中 %s | %s:%d | %s" % (label, rel, lineno, line.strip()[:120]))
+    print("扫描文本文件: %d 个" % scanned)
+    print("命中: %d 条" % hits)
+    print("结论: %s" % ("PASS（无命中）" if hits == 0 else "FAIL"))
+    return 0 if hits == 0 else 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

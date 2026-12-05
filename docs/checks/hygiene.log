@@ -1,0 +1,6 @@
+﻿$ python scripts/hygiene_check.py
+扫描文本文件: 15 个
+命中: 0 条
+结论: PASS（无命中）
+
+EXIT=0

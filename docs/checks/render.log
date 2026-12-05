@@ -1,0 +1,11 @@
+﻿$ python scripts/render_dictionary.py
+写出 docs/capability-dictionary.md                     20173 字节
+写出 docs/demand-types.md                               3337 字节
+写出 docs/demand-mapping.md                            12736 字节
+写出 exports/capability-types.csv                      16303 字节
+写出 exports/demand-capability-pairs.csv                8160 字节
+写出 exports/capability_tag_seed.sql                   25899 字节
+写出 exports/capability-type-dictionary.xlsx           28064 字节
+渲染完成：14 分组 / 72 类型 / 25 需求类型 / 99 配对
+
+EXIT=0

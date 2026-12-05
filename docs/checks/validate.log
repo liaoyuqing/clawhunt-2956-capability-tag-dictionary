@@ -1,0 +1,66 @@
+﻿$ python scripts/validate_dictionary.py
+数据源: data/capability_dictionary.json
+字典: 能力供给类型标签字典 v1.0.0
+
+== 验收判据与实测 ==
+AC1 分组数                    14         >= 10       
+AC1 能力类型数                  72         >= 50       
+AC1 每组类型数上限                6          <= 8        
+AC1 每组类型数下限                4          >= 4        
+AC2 配对条目数                  99         >= 72       
+AC2 每类型最少配对                1          >= 1        
+AC2 每需求被引用下限               1          >= 1        
+AC3 定义最长字数                 20         <= 40       
+AC3 定义最短字数                 16         >= 1        
+需求类型数                      25         参考值         
+
+== 分组明细（每组类型数） ==
+TECH   技术研发          6  PASS
+PDES   产品设计          5  PASS
+MFG    生产制造          6  PASS
+CHAN   渠道与销售         5  PASS
+MKT    市场营销          5  PASS
+CAPI   资金与投资         4  PASS
+LEGL   法律与财税         6  PASS
+HRES   人力资源          5  PASS
+DAIA   数据与 AI        6  PASS
+SPAC   场地与设备         5  PASS
+LOGI   物流与供应链        4  PASS
+BRND   品牌与文化传媒       5  PASS
+EDU    教育培训          5  PASS
+GLBL   跨境与外贸         5  PASS
+
+== 需求类型被引用次数 ==
+DEM-SOFT       软件定制开发            6
+DEM-APP        移动应用开发            1
+DEM-DATA       数据分析与报表           6
+DEM-AI         智能应用落地            3
+DEM-OPS        系统运维与托管           4
+DEM-UX         界面与体验设计           2
+DEM-PROD       产品与工业设计           3
+DEM-BRAND      品牌与视觉设计           5
+DEM-SAMPLE     打样与试制             6
+DEM-BATCH      批量生产代工            5
+DEM-SUPPLY     采购寻源              1
+DEM-LOGI       仓配与运输             4
+DEM-INSTALL    现场安装与施工           1
+DEM-SPACE      场地租赁与会务           4
+DEM-EVENT      活动策划与执行           4
+DEM-PROMO      市场推广与获客           6
+DEM-CHANNEL    渠道拓展与分销           6
+DEM-RSRCH      市场调研与洞察           1
+DEM-FUND       融资与资本对接           5
+DEM-LEGAL      合同与合规审查           4
+DEM-TAX        财税核算与筹划           2
+DEM-IP         知识产权与资质           2
+DEM-HIRE       招聘与人才配置           4
+DEM-TRAIN      培训与咨询             9
+DEM-CROSS      跨境出海与报关           5
+
+== 定义字数 ==
+min=16 max=20 avg=18.2 上限=40
+
+== 失败项 0 条 ==
+结论: PASS（14 分组 / 72 类型 / 25 需求类型 / 99 配对，定义 16-20 字）
+
+EXIT=0

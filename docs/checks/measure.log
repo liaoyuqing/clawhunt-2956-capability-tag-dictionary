@@ -1,0 +1,48 @@
+﻿$ python scripts/measure.py
+数据源: data/capability_dictionary.json
+分组数: 14
+能力供给类型数: 72
+需求类型数: 25
+配对条目数: 99
+定义字数: min=16 max=20 avg=18.2
+每组类型数: min=4 max=6
+每需求被引用次数: min=1 max=9
+每类型配对次数: min=1 max=2
+名称去重后: 72 / 72
+定义去重后: 72 / 72
+校验结论: PASS（失败项 0 条）
+
+分组明细:
+  TECH  技术研发       6
+  PDES  产品设计       5
+  MFG   生产制造       6
+  CHAN  渠道与销售      5
+  MKT   市场营销       5
+  CAPI  资金与投资      4
+  LEGL  法律与财税      6
+  HRES  人力资源       5
+  DAIA  数据与 AI     6
+  SPAC  场地与设备      5
+  LOGI  物流与供应链     4
+  BRND  品牌与文化传媒    5
+  EDU   教育培训       5
+  GLBL  跨境与外贸      5
+
+产物字节数:
+  docs/capability-dictionary.md                     20173
+  docs/demand-types.md                               3337
+  docs/demand-mapping.md                            12736
+  exports/capability-types.csv                      16303
+  exports/demand-capability-pairs.csv                8160
+  exports/capability_tag_seed.sql                   25899
+  exports/capability-type-dictionary.xlsx           28064
+  合计                                               114672
+
+XLSX 工作表行数（含表头）:
+  说明            14 行 x  2 列
+  能力供给类型        73 行 x 10 列
+  供需配对         100 行 x  6 列
+  需求类型          26 行 x  6 列
+  分组统计          15 行 x  5 列
+
+EXIT=0
